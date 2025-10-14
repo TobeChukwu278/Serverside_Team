@@ -4,7 +4,10 @@
   "description": "Marketmeet is a market place where skills meet visibility. It connects freelancers, creators, and service providers with people who need their services, helping both sides grow. It's simple, impactful, and built from the ground up by us",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon src/server.ts",
+    "start": "ts-node dist/server.ts",
+    "build": "tsc"
   },
   "repository": {
     "type": "git",
@@ -27,5 +30,12 @@
     "express": "^5.1.0",
     "meilisearch": "^0.53.0",
     "redis": "^5.8.3"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.7.2",
+    "nodemon": "^3.1.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
   }
 }
